@@ -16,5 +16,8 @@
  2. windows 버전 기준 받은 파일을 실행하여, 설치한다.
  3. C:\Go\ 라는 디렉토리가 생겼다.
  4. 내컴퓨터 > 마우스오른쪽 버튼 > 속성 > 고급 시스템 설정 > 환경변수 > Path 맨뒤에 ;C:\Go\bin 을 등록해준다.
- 5. 설치가 잘되었는지 cmd 창을 열고 go version 이라고 쳐본다. 출력값으로(go version go1.10.3 windows/amd64) 나온다.
+ 5. 설치확인
+   - cmd 창 열기
+   - >> (입력)go version
+   - >> (출력)go version go1.10.3 windows/amd64
  6. 설치가 끝났다.
